@@ -237,12 +237,12 @@ https://img.shields.io/npm/v/seeded-random-utilities.svg
 - Then the golden capture from the PUBLISHED version in a scratch project (scripts/golden-capture-npm.template.cjs).
 
 # README images (scripts/check-readme-images.mjs --registry npm, repository README then the README in the published 2.0.0 tarball)
-3 image(s) in D:/m4bwa/Claude/Projects/Ai/seeded-random-utilities/README.md, checked for npm
+3 image(s) in README.md, checked for npm
 ok   [npm version] https://img.shields.io/npm/v/seeded-random-utilities.svg
 ok   [CI] https://github.com/m4bwav/seeded-random-utilities/actions/workflows/ci.yml/badge.svg
 ok   [npm downloads] https://img.shields.io/npm/dm/seeded-random-utilities.svg
 every image works
-3 image(s) in C:/Users/m4bwa/AppData/Local/Temp/claude/d--m4bwa-Claude-Projects-Ai/9b3d7d81-31bb-4706-83bc-55975313ccc2/scratchpad/versions/x-2.0.0/package/README.md, checked for npm
+3 image(s) in a scratch copy of README.md, checked for npm
 ok   [npm version] https://img.shields.io/npm/v/seeded-random-utilities.svg
 ok   [CI] https://github.com/m4bwav/seeded-random-utilities/actions/workflows/ci.yml/badge.svg
 ok   [npm downloads] https://img.shields.io/npm/dm/seeded-random-utilities.svg
