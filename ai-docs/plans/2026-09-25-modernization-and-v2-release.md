@@ -11,7 +11,7 @@ summary: "the living plan for seeded-random-utilities 2.0.0: survey and baseline
 
 # Modernization and v2.0.0 release plan: seeded-random-utilities
 
-This is a living plan. Tick items as they land and put the evidence (commit, pull request, workflow run id, `npm view` output) in [../log.md](../log.md); dates are absolute. It follows the package modernization playbook, which lives outside this repository at `D:\m4bwa\Claude\Projects\Ai\package-modernization\playbook.md`. It copies its templates from get-title-at-url (`D:\m4bwa\Claude\Projects\Ai\get-title-at-url`, public at github.com/m4bwav/get-title-at-url), whose own plan is the reference run.
+This is a living plan. Tick items as they land and put the evidence (commit, pull request, workflow run id, `npm view` output) in [../log.md](../log.md); dates are absolute. It follows the package modernization playbook, which lives outside this repository at `..\package-modernization\playbook.md`. It copies its templates from get-title-at-url (`..\get-title-at-url`, public at github.com/m4bwav/get-title-at-url), whose own plan is the reference run.
 
 The research behind the determinism decisions is [../notes/2026-09-25-rand-seed-history-and-the-1-1-4-golden-sequences.md](../notes/2026-09-25-rand-seed-history-and-the-1-1-4-golden-sequences.md), and the decision record is [../decisions/2026-09-25-v2-shape-keep-the-1-1-4-sequences-zero-deps-deprecated-aliases.md](../decisions/2026-09-25-v2-shape-keep-the-1-1-4-sequences-zero-deps-deprecated-aliases.md). Paths of files that do not exist yet are written without code formatting.
 
@@ -280,7 +280,7 @@ get-title-at-url's library entry, without the CLI entry and without the version 
 
 ### Stage 0: survey, baseline, docs (2026-09-25, no package code changed)
 
-- [x] Cloned to `D:\m4bwa\Claude\Projects\Ai\seeded-random-utilities` and ran the playbook's survey. The table above holds the results; the log holds the evidence.
+- [x] Cloned and ran the playbook's survey. The table above holds the results; the log holds the evidence.
 - [x] Ran the old build and tests as they are: through Git Bash, lint, test and build pass; under cmd.exe they fail.
 - [x] Captured golden outputs from the published 1.1.4 in a scratch project before any code change. Committed `test/golden/1.1.4.json` and the capture script `test/golden/capture-1.1.4.cjs`; neither is part of the 1.1.4 build or its jest run.
 - [x] Researched rand-seed's history and checked a zero-dependency port against the fixtures (the research note).

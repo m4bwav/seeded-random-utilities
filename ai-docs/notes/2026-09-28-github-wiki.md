@@ -41,7 +41,7 @@ Wikiwright's update mode, wiki commit `3b789c5` (`7980d4b..3b789c5`, fast-forwar
 
 ## Where the pages are
 
-`D:\m4bwa\Claude\Projects\Ai\seeded-random-utilities.wiki` (a sibling of this clone, outside this repository), branch `master`, remote `origin` = `https://github.com/m4bwav/seeded-random-utilities.wiki.git`. Files: `Home.md`, `Getting-Started.md`, `API-Reference.md`, `Same-Seed-Same-Sequence.md`, `Errors-and-Edge-Cases.md`, `Recipes.md`, `Versions-and-Upgrading.md`, `FAQ.md`, `Development.md`, `_Sidebar.md`, `_Footer.md`. Plain markdown links between pages (`[Recipes](Recipes)`), no wikilinks, LF line endings.
+`..\seeded-random-utilities.wiki` (a sibling of this clone, outside this repository), branch `master`, remote `origin` = `https://github.com/m4bwav/seeded-random-utilities.wiki.git`. Files: `Home.md`, `Getting-Started.md`, `API-Reference.md`, `Same-Seed-Same-Sequence.md`, `Errors-and-Edge-Cases.md`, `Recipes.md`, `Versions-and-Upgrading.md`, `FAQ.md`, `Development.md`, `_Sidebar.md`, `_Footer.md`. Plain markdown links between pages (`[Recipes](Recipes)`), no wikilinks, LF line endings.
 
 ## How it was published
 
@@ -49,7 +49,7 @@ The wiki feature had been switched off in Stage 2 of the modernization (log, 202
 
 ## Updating the wiki later
 
-1. `git -C D:\m4bwa\Claude\Projects\Ai\seeded-random-utilities.wiki pull --ff-only`.
+1. `git -C ..\seeded-random-utilities.wiki pull --ff-only`.
 2. Re-verify in a scratch folder outside the repository:
    - `npm init -y`, then `npm install seeded-random-utilities@<new> typescript@6`, and copy in the newest `*-wiki-verify.mjs` (2026-09-29) with `VERSION` changed.
    - Install `seeded-random-utilities@1.1.4`, `@1.1.3` and `@1.0.0` in three more folders, and `deno` and `bun` from npm in a fifth.
